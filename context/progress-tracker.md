@@ -9,9 +9,14 @@ change.
 
 ## Current Goal
 
-- Feature 02 (TBD — see feature-specs/)
+- Feature 02: Editor Chrome (Navbar + Sidebar shell)
 
 ## Completed
+
+- Feature 02: Editor Chrome
+  - `components/editor/editor-navbar.tsx` — fixed-height navbar, sidebar toggle (PanelLeftOpen/PanelLeftClose), left/center/right sections, dark bg + bottom border
+  - `components/editor/project-sidebar.tsx` — floating overlay (z-40, fixed), slides from left via CSS transform, Tabs (My Projects / Shared) with empty placeholders, full-width New Project button
+  - Dialog pattern: existing globals.css color tokens ready for future dialogs; no new dialogs built yet
 
 - Feature 01: Design System
   - `components.json` — shadcn/ui configured (new-york style, Tailwind v4, CSS variables)
@@ -25,7 +30,7 @@ change.
 
 ## Next Up
 
-- Feature 02 (TBD — see feature-specs/)
+- Feature 03 (TBD — see feature-specs/)
 
 ## Open Questions
 
